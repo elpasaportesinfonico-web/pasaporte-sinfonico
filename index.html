@@ -82,6 +82,9 @@
 
     /* ── Episodios ── */
     .ep-card__platforms { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .8rem; }
+    .ep-card__part { margin-top: .9rem; }
+    .ep-card__part-label { display: block; font-family: var(--f-label); font-size: .72rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--secondary-glow); margin-bottom: .35rem; }
+    .ep-card__part .ep-card__platforms { margin-top: 0; }
     .ep-card__guidelink { display: inline-block; margin-top: .9rem; font-family: var(--f-label); font-size: .76rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); }
 
     .more-episodes { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--rule); }
@@ -235,7 +238,7 @@
       },
       {
         id: 'londres',
-        img: 'https://images.pexels.com/photos/1486222/pexels-photo-1486222.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&dpr=1',
+        img: 'https://images.unsplash.com/photo-1647779134635-85565deeb4bb?auto=format&fit=crop&w=800&h=450&q=80',
         typeColor: '#9b4fd0',
         category: 'Rock Psicodélico',
         title: 'Londres',
@@ -279,35 +282,20 @@
         guideTags: ['Cómo llegar', 'Transporte', 'Circuito'],
       },
       {
-        id: 'ny-1',
+        id: 'nueva-york',
         img: 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&h=450&q=80',
         typeColor: '#2bb3a3',
         category: 'Música Afrocaribeña',
-        title: 'Música Afrocaribeña — New York (1ra parte)',
-        kicker: 'Nueva York · El Barrio · Salsa Brava',
-        description: 'La capital mundial de la salsa: El Barrio, el Bronx y los clubes donde la música afrocaribeña se volvió neoyorquina.',
-        spotify: 'https://open.spotify.com/episode/7hElUe7uoZI8wUA7mP5LN9',
-        ivoox: 'https://www.ivoox.com/en/musica-afrocaribena-new-york-1ra-parte-audios-mp3_rf_115814013_1.html',
-        fountain: FOUNTAIN_SHOW,
+        title: 'Música Afrocaribeña — Nueva York',
+        kicker: 'El Barrio · El Bronx · La era Fania',
+        description: 'La capital mundial de la salsa, en dos entregas: El Barrio, el Bronx y los clubes donde la música afrocaribeña se volvió neoyorquina — y la era Fania que la llevó al mundo.',
+        parts: [
+          { label: '1ra parte', spotify: 'https://open.spotify.com/episode/7hElUe7uoZI8wUA7mP5LN9', ivoox: 'https://www.ivoox.com/en/musica-afrocaribena-new-york-1ra-parte-audios-mp3_rf_115814013_1.html', fountain: FOUNTAIN_SHOW },
+          { label: '2da parte', spotify: 'https://open.spotify.com/episode/1AoUMoA6jTCM3gtKe1SIfN', ivoox: 'https://www.ivoox.com/en/musica-afrocaribena-new-york-2da-parte-audios-mp3_rf_119031727_1.html', fountain: FOUNTAIN_SHOW },
+        ],
         guideHref: './guias/nueva-york-salsa-guide.html',
         guideTitle: 'Nueva York — Salsa Brava',
-        guideDescription: 'De El Barrio al Bronx: Casa Amadeo, el Copacabana, La Fonda y los escenarios de la Fania — llegada, hoteles y el circuito día a día.',
-        guideTags: ['Cómo llegar', 'Hoteles', 'Circuito'],
-      },
-      {
-        id: 'ny-2',
-        img: 'https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=800&h=450&q=80',
-        typeColor: '#2bb3a3',
-        category: 'Música Afrocaribeña',
-        title: 'Música Afrocaribeña — New York (2da parte)',
-        kicker: 'Nueva York · La era Fania',
-        description: 'La segunda parte del viaje: la era Fania, los venues legendarios y el legado que sigue sonando en cada esquina de Nueva York.',
-        spotify: 'https://open.spotify.com/episode/1AoUMoA6jTCM3gtKe1SIfN',
-        ivoox: 'https://www.ivoox.com/en/musica-afrocaribena-new-york-2da-parte-audios-mp3_rf_119031727_1.html',
-        fountain: FOUNTAIN_SHOW,
-        guideHref: './guias/nueva-york-salsa-guide.html',
-        guideTitle: 'Nueva York — Salsa Brava',
-        guideDescription: 'De El Barrio al Bronx: Casa Amadeo, el Copacabana, La Fonda y los escenarios de la Fania — llegada, hoteles y el circuito día a día.',
+        guideDescription: 'De El Barrio al Bronx: Casa Amadeo, el Copacabana, La Fonda y los escenarios de la Fania — llegada, hoteles y el circuito día a día. Cubre las dos partes del episodio.',
         guideTags: ['Cómo llegar', 'Hoteles', 'Circuito'],
       },
       {
@@ -347,28 +335,14 @@
         typeColor: '#e57315',
         category: 'Especial',
         title: 'Australia al ritmo de AC/DC',
-        kicker: 'Sídney · Melbourne · Adelaida',
-        description: 'Una guía de viaje completa que sigue los pasos de la banda más electrizante del planeta, ciudad por ciudad.',
-        spotify: 'https://open.spotify.com/episode/4yFQsqp7AfIG9NW1935c6X',
-        ivoox: 'https://www.ivoox.com/en/australia-ac-dc-sidney-melbourne-audios-mp3_rf_175173301_1.html',
-        fountain: FOUNTAIN_SHOW,
+        kicker: 'Sídney · Melbourne · Adelaida · Perth',
+        description: 'Los pasos de la banda más electrizante del planeta, ciudad por ciudad y en dos entregas: de Sídney y Melbourne hasta cruzar el continente rumbo a Perth.',
+        parts: [
+          { label: 'Parte I', spotify: 'https://open.spotify.com/episode/4yFQsqp7AfIG9NW1935c6X', ivoox: 'https://www.ivoox.com/en/australia-ac-dc-sidney-melbourne-audios-mp3_rf_175173301_1.html', fountain: FOUNTAIN_SHOW },
+          { label: 'Parte II', spotify: 'https://open.spotify.com/episode/0GGLLV7GGVr7rJ5dKooWlS', ivoox: 'https://www.ivoox.com/en/australia-ac-dc-adelaide-perth-audios-mp3_rf_177599903_1.html', fountain: 'https://www.fountain.fm/episode/ZFKdDipSuWEuISkJwRFc' },
+        ],
         guideHref: './guias/guia-australia-acdc-2.html',
-        guideDescription: 'Sídney (5 días), Melbourne (4 días) y Adelaida (3 días) — vuelos, festivales y el circuito completo por AC/DC.',
-        guideTags: ['Vuelos', 'Festivales', 'Circuito'],
-      },
-      {
-        id: 'australia-2',
-        img: 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&h=450&q=80',
-        typeColor: '#e57315',
-        category: 'Especial · Nuevo',
-        title: 'Australia al ritmo de AC/DC — Parte II',
-        kicker: 'Adelaida · Perth',
-        description: 'La ruta continúa: de Adelaida a Perth siguiendo los pasos de los hermanos Young hasta el otro extremo del continente australiano.',
-        spotify: 'https://open.spotify.com/episode/0GGLLV7GGVr7rJ5dKooWlS',
-        ivoox: 'https://www.ivoox.com/en/australia-ac-dc-adelaide-perth-audios-mp3_rf_177599903_1.html',
-        fountain: 'https://www.fountain.fm/episode/ZFKdDipSuWEuISkJwRFc',
-        guideHref: './guias/guia-australia-acdc-2.html',
-        guideDescription: 'La misma guía completa de Australia: vuelos, festivales y el circuito ciudad por ciudad — ahora con la segunda parte del episodio.',
+        guideDescription: 'Sídney, Melbourne, Adelaida y Perth — vuelos, festivales y el circuito completo por AC/DC. Cubre las dos partes del episodio.',
         guideTags: ['Vuelos', 'Festivales', 'Circuito'],
       },
     ];
@@ -471,18 +445,23 @@
                   <div className="ep-card__img">
                     <img src={ep.img} alt={ep.title} loading="lazy" />
                   </div>
-                  <div className="ep-card__platforms">
-                    <Button variant="quiet" size="sm" href={ep.spotify} target="_blank" rel="noopener noreferrer">Spotify</Button>
-                    <Button variant="quiet" size="sm" href={ep.ivoox} target="_blank" rel="noopener noreferrer">iVoox</Button>
-                    <Button variant="quiet" size="sm" href={ep.fountain} target="_blank" rel="noopener noreferrer">Fountain.fm</Button>
-                  </div>
+                  {(ep.parts || [{ label: null, spotify: ep.spotify, ivoox: ep.ivoox, fountain: ep.fountain }]).map((part, i) => (
+                    <div className={part.label ? 'ep-card__part' : ''} key={part.label || i}>
+                      {part.label && <span className="ep-card__part-label">{part.label}</span>}
+                      <div className="ep-card__platforms">
+                        <Button variant="quiet" size="sm" href={part.spotify} target="_blank" rel="noopener noreferrer">Spotify</Button>
+                        <Button variant="quiet" size="sm" href={part.ivoox} target="_blank" rel="noopener noreferrer">iVoox</Button>
+                        <Button variant="quiet" size="sm" href={part.fountain} target="_blank" rel="noopener noreferrer">Fountain.fm</Button>
+                      </div>
+                    </div>
+                  ))}
                   <a className="ep-card__guidelink" href={ep.guideHref} target="_blank" rel="noopener noreferrer">📖 Ver guía de viaje →</a>
                 </Card>
               ))}
             </div>
 
             <div className="more-episodes">
-              <p className="more-episodes__label">Todo el catálogo · {MORE_EPISODES.length + FEATURED_EPISODES.length} episodios publicados</p>
+              <p className="more-episodes__label">Todo el catálogo · {MORE_EPISODES.length + FEATURED_EPISODES.reduce((n, ep) => n + (ep.parts ? ep.parts.length : 1), 0)} episodios publicados</p>
               <ul className="ep-list">
                 {MORE_EPISODES.map(ep => (
                   <li className="ep-row" key={ep.id}>

@@ -271,6 +271,28 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
 .fade-up.visible { opacity:1; transform:translateY(0); }
 
 @media (max-width:768px) { .nav-links { display:none; } .hero-title { line-height:0.92; } }
+
+/* ═══ BANDA SONORA · SPOTIFY ═══ */
+.sp-episodes { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:2rem; margin-bottom:4.5rem; }
+.sp-ep { background:var(--base-3); border:1px solid var(--rule); border-radius:3px; padding:1.8rem; transition:border-color .4s, transform .4s; }
+.sp-ep:hover { border-color:var(--accent); transform:translateY(-4px); }
+.sp-ep .ep-kicker { font-family:var(--f-label); font-size:0.68rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--accent); margin-bottom:0.7rem; }
+.sp-ep h3 { font-family:var(--f-head); font-size:1.6rem; letter-spacing:0.02em; color:var(--bone); margin-bottom:0.5rem; line-height:1.2; }
+.sp-ep .ep-meta { font-family:var(--f-label); font-size:0.7rem; letter-spacing:0.14em; color:var(--smoke); text-transform:uppercase; margin-bottom:0.9rem; }
+.sp-ep p { font-size:0.85rem; line-height:1.75; color:rgba(227,221,207,0.72); margin-bottom:1.2rem; }
+.sp-ep iframe { border-radius:10px; display:block; width:100%; border:0; }
+.sp-ep .ep-open { display:inline-block; margin-top:1rem; font-family:var(--f-label); font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(200,149,74,0.30); padding-bottom:2px; }
+.sp-ep .ep-open:hover { color:var(--accent-bright); border-color:var(--accent-bright); }
+.artist-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:1.1rem; }
+.artist-card { display:block; text-decoration:none; background:var(--base-3); border:1px solid var(--rule); border-radius:3px; padding:1.3rem 1.1rem; transition:border-color .35s, background .35s, transform .35s; position:relative; overflow:hidden; }
+.artist-card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent); transform:scaleY(0); transform-origin:bottom; transition:transform .35s; }
+.artist-card:hover { border-color:rgba(200,149,74,0.55); background:var(--base-4); transform:translateY(-3px); }
+.artist-card:hover::before { transform:scaleY(1); }
+.artist-card .ac-role { font-family:var(--f-label); font-size:0.6rem; letter-spacing:0.24em; text-transform:uppercase; color:var(--secondary-glow); margin-bottom:0.45rem; }
+.artist-card .ac-name { font-family:var(--f-head); font-size:1.3rem; letter-spacing:0.02em; color:var(--bone); line-height:1.2; margin-bottom:0.4rem; }
+.artist-card .ac-note { font-size:0.75rem; line-height:1.55; color:var(--smoke); font-style:italic; }
+.artist-card .ac-go { display:block; margin-top:0.8rem; font-family:var(--f-label); font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); }
+
 </style>
 </head>
 
@@ -287,6 +309,7 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
     <li><a href="#itinerario">Itinerario</a></li>
     <li><a href="#cultura">Cultura</a></li>
     <li><a href="#festivales">Festivales</a></li>
+    <li><a href="#banda-sonora">Banda Sonora</a></li>
   </ul>
 </nav>
 
@@ -546,7 +569,7 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
           <div class="tl-place">Stax Museum of American Soul Music</div>
           <div class="tl-desc">En Soulsville, sobre el sitio original del sello Stax. De aquí salieron Otis Redding, Isaac Hayes, Booker T. Si el blues fue la raíz, el soul fue la flor — y este museo te cuenta cómo el dolor del Delta se volvió groove. No te pierdas el Cadillac dorado de Isaac Hayes. Dale dos horas, mínimo.</div>
           <div class="tl-links">
-            <a href="https://staxmuseum.com" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://staxmuseum.org" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Stax+Museum+Memphis" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -706,7 +729,7 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
           <div class="card-title">Stax Museum of American Soul Music</div>
           <p class="card-desc">Una réplica fiel del estudio Stax en su sitio original, con más de 2.000 objetos. Cuenta cómo un sello de Memphis convirtió el dolor del sur en el groove que conquistó el planeta, y cómo la música y los derechos civiles caminaron juntos.</p>
           <div class="card-links">
-            <a href="https://staxmuseum.com" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://staxmuseum.org" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Stax+Museum+Memphis" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -948,7 +971,7 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
           <div class="card-title">The Blues Foundation — HART Fund</div>
           <p class="card-desc">El HART Fund da apoyo médico directo a músicos de blues sin recursos y costea funerales dignos. Puedes donar, o hacerte guía voluntario en el Blues Hall of Fame Museum. Cuidar a quien sostiene la música es la forma más concreta de gratitud.</p>
           <div class="card-links">
-            <a href="https://blues.org/hart-fund/" target="_blank" class="btn btn-web">🌐 Participar</a>
+            <a href="https://blues.org/donate/" target="_blank" class="btn btn-web">🌐 Participar</a>
             <a href="https://www.google.com/maps/search/Blues+Hall+of+Fame+Memphis" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -1010,6 +1033,101 @@ footer { background:var(--base-2); border-top:1px solid rgba(200,149,74,0.15); p
     </div>
   </div>
 </section>
+
+
+<!-- ═══ BANDA SONORA · SPOTIFY ═══ -->
+<section class="section" id="banda-sonora" style="background:var(--base-1);border-top:1px solid rgba(200,149,74,0.30)">
+  <div class="section-inner">
+    <div class="section-rule"><span class="section-tag">Ponte los audífonos</span></div>
+    <h2 class="section-title">La banda sonora<br>de <em>este viaje</em></h2>
+    <p class="section-lead">Esta guía nació de un episodio de El Pasaporte Sinfónico. Escúchalo antes de salir — o mientras manejas por la Highway 61 — y después métete de cabeza en los perfiles de quienes inventaron este sonido.</p>
+
+    <div class="sp-episodes">
+      <div class="sp-ep fade-up">
+        <div class="ep-kicker">Episodio 1 · El Blues</div>
+        <h3>El Delta del Mississippi</h3>
+        <div class="ep-meta">Clarksdale · Memphis · Nashville · Temporada 1</div>
+        <p>El cruce de las carreteras 61 y 49, la leyenda de Robert Johnson y el viaje del blues desde las plantaciones hasta Beale Street. Con Canuto's Blues Band como artista invitado.</p>
+        <iframe style="border-radius:10px" src="https://open.spotify.com/embed/episode/5S1JYCN5I3bn73tlLgsae6?utm_source=generator&amp;theme=0" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <a href="https://open.spotify.com/episode/5S1JYCN5I3bn73tlLgsae6" target="_blank" rel="noopener" class="ep-open">Abrir en Spotify ↗</a>
+      </div>
+    </div>
+
+    <div class="section-rule"><span class="section-tag">Los arquitectos del sonido</span></div>
+    <h2 class="section-title" style="font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:1.2rem">Perfiles en <em>Spotify</em></h2>
+    <p class="section-lead" style="margin-bottom:2.5rem">Once nombres que levantaron el blues del Delta, desde las grabaciones de campo de los años treinta hasta el hill country de los noventa. Toca cualquiera para abrir su perfil completo.</p>
+
+    <div class="artist-grid">
+        <a href="https://open.spotify.com/artist/0f8MDDzIc6M4uH1xH0o0gy" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">La encrucijada</div>
+          <div class="ac-name">Robert Johnson</div>
+          <div class="ac-note">Veintinueve canciones grabadas en dos sesiones bastaron para fundar una mitología entera.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/7aExFIr0IHWO5aFjMrGwKw" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El padre del Delta</div>
+          <div class="ac-name">Charley Patton</div>
+          <div class="ac-note">Dockery Farms fue su plantación y su escuela: de ahí salió todo lo demás.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/15oeqKO5k5uZ5773tWvpda" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El predicador</div>
+          <div class="ac-name">Son House</div>
+          <div class="ac-note">Entre el púlpito y la botella de slide, enseñó a Muddy Waters cómo se hacía.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">De Stovall a Chicago</div>
+          <div class="ac-name">Muddy Waters</div>
+          <div class="ac-note">Lomax lo grabó en una plantación; diez años después electrificó el blues en el norte.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/0Wxy5Qka8BN9crcFkiAxSR" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">La voz</div>
+          <div class="ac-name">Howlin' Wolf</div>
+          <div class="ac-note">Metro noventa y un rugido que no se parecía a nada humano ni a nada anterior.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El boogie</div>
+          <div class="ac-name">John Lee Hooker</div>
+          <div class="ac-note">Un acorde, un pie golpeando el suelo y toda una carrera construida sobre el trance.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/5xLSa7l4IV1gsQfhAMvl0U" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Lucille</div>
+          <div class="ac-name">B.B. King</div>
+          <div class="ac-note">Nacido en Itta Bena, convirtió el vibrato en firma y el Delta en repertorio universal.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/0q9kpdDkEA3H17gcRMjgVS" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El slide eléctrico</div>
+          <div class="ac-name">Elmore James</div>
+          <div class="ac-note">Su 'Dust My Broom' es el riff de slide más versionado de la historia del blues.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/6bR0cgMtkCVpm0I5yrDNzO" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">La original</div>
+          <div class="ac-name">Big Mama Thornton</div>
+          <div class="ac-note">Grabó 'Hound Dog' tres años antes que Elvis, y con mucha más rabia.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/5aygfDCEaX5KTZOxSCpT9o" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El zurdo de Indianola</div>
+          <div class="ac-name">Albert King</div>
+          <div class="ac-note">Tocaba una Flying V al revés y sin afinación estándar. Nadie ha sonado igual desde entonces.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/2drMeidRg4jc07neGOL0Ip" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Hill Country</div>
+          <div class="ac-name">R.L. Burnside</div>
+          <div class="ac-note">El eslabón entre las colinas de Misisipi y el blues sucio de los años noventa.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+    </div>
+  </div>
+</section>
+
 
 <!-- FOOTER -->
 <footer>

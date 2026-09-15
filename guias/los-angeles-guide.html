@@ -500,6 +500,28 @@ body::after {
 .seal-hero  { width:112px; height:112px; margin-bottom:1.6rem; position:relative; z-index:2; filter:drop-shadow(0 10px 34px rgba(0,0,0,0.55)); }
 .seal-footer{ width:70px; height:70px; margin:0 auto 1rem; display:block; }
 .nav-logo   { display:flex; align-items:center; gap:0.75rem; }
+
+/* ═══ BANDA SONORA · SPOTIFY ═══ */
+.sp-episodes { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:2rem; margin-bottom:4.5rem; }
+.sp-ep { background:var(--base-3); border:1px solid var(--rule); border-radius:3px; padding:1.8rem; transition:border-color .4s, transform .4s; }
+.sp-ep:hover { border-color:var(--accent); transform:translateY(-4px); }
+.sp-ep .ep-kicker { font-family:var(--f-label); font-size:0.68rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--accent); margin-bottom:0.7rem; }
+.sp-ep h3 { font-family:var(--f-head); font-size:1.6rem; letter-spacing:0.02em; color:var(--bone); margin-bottom:0.5rem; line-height:1.2; }
+.sp-ep .ep-meta { font-family:var(--f-label); font-size:0.7rem; letter-spacing:0.14em; color:var(--smoke); text-transform:uppercase; margin-bottom:0.9rem; }
+.sp-ep p { font-size:0.85rem; line-height:1.75; color:rgba(227,221,207,0.72); margin-bottom:1.2rem; }
+.sp-ep iframe { border-radius:10px; display:block; width:100%; border:0; }
+.sp-ep .ep-open { display:inline-block; margin-top:1rem; font-family:var(--f-label); font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(232,169,58,0.30); padding-bottom:2px; }
+.sp-ep .ep-open:hover { color:var(--accent-bright); border-color:var(--accent-bright); }
+.artist-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:1.1rem; }
+.artist-card { display:block; text-decoration:none; background:var(--base-3); border:1px solid var(--rule); border-radius:3px; padding:1.3rem 1.1rem; transition:border-color .35s, background .35s, transform .35s; position:relative; overflow:hidden; }
+.artist-card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent); transform:scaleY(0); transform-origin:bottom; transition:transform .35s; }
+.artist-card:hover { border-color:rgba(232,169,58,0.55); background:var(--base-4); transform:translateY(-3px); }
+.artist-card:hover::before { transform:scaleY(1); }
+.artist-card .ac-role { font-family:var(--f-label); font-size:0.6rem; letter-spacing:0.24em; text-transform:uppercase; color:var(--secondary-glow); margin-bottom:0.45rem; }
+.artist-card .ac-name { font-family:var(--f-head); font-size:1.3rem; letter-spacing:0.02em; color:var(--bone); line-height:1.2; margin-bottom:0.4rem; }
+.artist-card .ac-note { font-size:0.75rem; line-height:1.55; color:var(--smoke); font-style:italic; }
+.artist-card .ac-go { display:block; margin-top:0.8rem; font-family:var(--f-label); font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); }
+
 </style>
 </head>
 
@@ -507,7 +529,7 @@ body::after {
 
 <!-- NAV -->
 <nav class="nav">
-  <a href="https://pasaporte-sinfonico.netlify.app" class="nav-logo">
+  <a href="https://elpasaportesinfonico-web.github.io/pasaporte-sinfonico/" class="nav-logo">
     <span class="brand-seal seal-nav"></span>
     <span>El Pasaporte Sinfónico
     <em>El podcast donde la música viaja</em></span>
@@ -519,6 +541,7 @@ body::after {
     <li><a href="#venues">Venues</a></li>
     <li><a href="#food">Gastronomía</a></li>
     <li><a href="#culture">Cultura</a></li>
+    <li><a href="#banda-sonora">Banda Sonora</a></li>
     <li><a href="#regenerative">Viaje Responsable</a></li>
   </ul>
 </nav>
@@ -762,7 +785,7 @@ body::after {
           <div class="tl-place">Intelligentsia Coffee, Silver Lake</div>
           <p class="tl-desc">El primer café del día en uno de los tostadores de referencia de la ciudad. Silver Lake es el barrio donde los músicos de hoy viven. Dos tazas, una ventana, y la sensación de que todo lo que importa en Los Ángeles está pasando exactamente aquí.</p>
           <div class="tl-links">
-            <a href="https://www.intelligentsiacoffee.com" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://www.intelligentsia.com" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Intelligentsia+Coffee+Silver+Lake+Los+Angeles" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -837,7 +860,7 @@ body::after {
           <div class="tl-place">Griffith Observatory — Los Ángeles de noche</div>
           <p class="tl-desc">Aquí se filmó Rebelde Sin Causa. Aquí Robby Krieger contó que la primera vez que vio Los Ángeles desde arriba entendió que la ciudad era tan extraña como la música que hacían. De noche, con las luces de la cuenca iluminando el horizonte hasta el Pacífico, es el mejor mirador gratuito del mundo. Sin discusión.</p>
           <div class="tl-links">
-            <a href="https://griffithobservatory.org" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://griffithobservatory.lacity.gov" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Griffith+Observatory+Los+Angeles" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -921,7 +944,7 @@ body::after {
           <div class="tl-place">Arts District, East Los Angeles</div>
           <p class="tl-desc">El barrio donde los artistas llegaron cuando no podían pagar Silverlake. Hoy es una mezcla de galerías, estudios de tatuaje, bares naturales, cervecerías artesanales y murales que cubren cuadras enteras. Smorgasburg LA (domingos) es el mejor mercado gastronómico al aire libre de la ciudad.</p>
           <div class="tl-links">
-            <a href="https://www.smorgasburg.com/la" target="_blank" class="btn btn-web">🌐 Smorgasburg</a>
+            <a href="https://smorgasburg.com/los-angeles" target="_blank" class="btn btn-web">🌐 Smorgasburg</a>
             <a href="https://www.google.com/maps/search/Arts+District+Los+Angeles+East" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -1070,7 +1093,7 @@ body::after {
           <div class="card-title">Intelligentsia Coffee</div>
           <p class="card-desc">Uno de los tres tostadores que definieron el movimiento del café de especialidad en Estados Unidos. La ubicación de Silver Lake es el punto de encuentro de músicos, diseñadores y guionistas que hacen que LA sea, a pesar de todo, una ciudad donde las ideas circulan. El cortado es una obra menor de ingeniería.</p>
           <div class="card-links">
-            <a href="https://www.intelligentsiacoffee.com" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://www.intelligentsia.com" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Intelligentsia+Coffee+Silver+Lake" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -1143,7 +1166,7 @@ body::after {
           <div class="card-title">Griffith Observatory</div>
           <p class="card-desc">Construcción art deco de 1935 en las colinas sobre Hollywood. Gratis para entrar. Las vistas de noche —toda la cuenca de Los Ángeles iluminada hasta el horizonte del Pacífico— son el equivalente visual de lo que Joni Mitchell intentó describir en "California". Aparca abajo y sube caminando por el sendero del parque.</p>
           <div class="card-links">
-            <a href="https://griffithobservatory.org" target="_blank" class="btn btn-web">🌐 Web</a>
+            <a href="https://griffithobservatory.lacity.gov" target="_blank" class="btn btn-web">🌐 Web</a>
             <a href="https://www.google.com/maps/search/Griffith+Observatory+2800+E+Observatory+Rd+Los+Angeles" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -1280,7 +1303,7 @@ body::after {
           <p class="card-desc">17 campeonatos de la NBA, el estadio más famoso del baloncesto profesional y una lista de leyendas que incluye a Magic Johnson, Kareem Abdul-Jabbar, Shaquille O'Neal, Kobe Bryant y LeBron James. Los Lakers juegan en el Crypto.com Arena en el centro de Los Ángeles, uno de los recintos de entretenimiento más activos del planeta. Una noche con los Lakers es Hollywood dentro de la cancha: celebridades en el courtside, la atmósfera eléctrica de LA Live y el eco de décadas de historia del baloncesto. Entradas desde $40 para temporada regular.</p>
           <div class="card-links">
             <a href="https://www.nba.com/lakers" target="_blank" class="btn btn-web">🌐 Web Oficial</a>
-            <a href="https://www.lakers.com/tickets" target="_blank" class="btn btn-web">🎟 Entradas Lakers</a>
+            <a href="https://www.nba.com/lakers/tickets" target="_blank" class="btn btn-web">🎟 Entradas Lakers</a>
             <a href="https://www.nba.com" target="_blank" class="btn btn-web">🏀 NBA.com</a>
             <a href="https://www.google.com/maps/search/Crypto.com+Arena+Los+Angeles" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
@@ -1370,7 +1393,7 @@ body::after {
           <div class="card-title">Cabrillo Marine Aquarium — Tidepool Programs</div>
           <p class="card-desc">En la punta sur de Los Ángeles, sobre el Pacífico de San Pedro, el acuario más completo sobre la fauna costera californiana ofrece programas de voluntariado y visitas guiadas a las pozas de mareas. Una experiencia que recuerda por qué el océano que inspiró a los Beach Boys merece ser cuidado.</p>
           <div class="card-links">
-            <a href="https://www.cabrillomarineaquarium.org" target="_blank" class="btn btn-web">🌐 Programa</a>
+            <a href="https://cma.recreation.parks.lacity.gov" target="_blank" class="btn btn-web">🌐 Programa</a>
             <a href="https://www.google.com/maps/search/Cabrillo+Marine+Aquarium+San+Pedro+Los+Angeles" target="_blank" class="btn btn-map">📍 Maps</a>
           </div>
         </div>
@@ -1415,17 +1438,118 @@ body::after {
   </div>
 </section>
 
+
+<!-- ═══ BANDA SONORA · SPOTIFY ═══ -->
+<section class="section" id="banda-sonora" style="background:var(--base-1);border-top:1px solid rgba(232,169,58,0.30)">
+  <div class="section-inner">
+    <div class="section-rule"><span class="section-tag">Ponte los audífonos</span></div>
+    <h2 class="section-title">La banda sonora<br>de <em>este viaje</em></h2>
+    <p class="section-lead">Esta guía nació de un episodio de El Pasaporte Sinfónico. Escúchalo antes de salir — o mientras subes por Laurel Canyon — y después métete de cabeza en los perfiles de quienes hicieron sonar así a esta ciudad.</p>
+
+    <div class="sp-episodes">
+      <div class="sp-ep fade-up">
+        <div class="ep-kicker">Episodio 5 · Rock Psicodélico</div>
+        <h3>Los Ángeles</h3>
+        <div class="ep-meta">Sunset Strip · Laurel Canyon · Temporada 1</div>
+        <p>De Laurel Canyon al Sunset Strip: The Doors, The Byrds y la escena que convirtió a Los Ángeles en el otro polo del rock psicodélico americano.</p>
+        <iframe style="border-radius:10px" src="https://open.spotify.com/embed/episode/1VUIjxKiEMcEYwuOctdjq9?utm_source=generator&amp;theme=0" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <a href="https://open.spotify.com/episode/1VUIjxKiEMcEYwuOctdjq9" target="_blank" rel="noopener" class="ep-open">Abrir en Spotify ↗</a>
+      </div>
+    </div>
+
+    <div class="section-rule"><span class="section-tag">Los arquitectos del sonido</span></div>
+    <h2 class="section-title" style="font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:1.2rem">Perfiles en <em>Spotify</em></h2>
+    <p class="section-lead" style="margin-bottom:2.5rem">Doce nombres que definieron el sonido de Los Ángeles entre 1965 y 1970, del folk eléctrico al desierto de Beefheart. Toca cualquiera para abrir su perfil completo.</p>
+
+    <div class="artist-grid">
+        <a href="https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Sunset Strip</div>
+          <div class="ac-name">The Doors</div>
+          <div class="ac-note">La casa del Whisky a Go Go y el órgano más siniestro que dio California.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/1PCZpxHJz7WAMF8EEq8bfc" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Folk eléctrico</div>
+          <div class="ac-name">The Byrds</div>
+          <div class="ac-note">La Rickenbacker de doce cuerdas que inventó el sonido jangle en Sunset Boulevard.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/3Q6OOkfssqoMSTtl11J5Uk" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Laurel Canyon</div>
+          <div class="ac-name">Love</div>
+          <div class="ac-note">'Forever Changes' es el disco más hermoso y más ignorado de toda la escena angelina.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/3eskO5m0H4yiF64vRySBjr" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El germen</div>
+          <div class="ac-name">Buffalo Springfield</div>
+          <div class="ac-note">De aquí salieron Neil Young y Stephen Stills, y con ellos media década de rock americano.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/1bs7HoMkSyQwcobCpE9KpN" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Armonías de California</div>
+          <div class="ac-name">The Mamas & the Papas</div>
+          <div class="ac-note">'California Dreamin'' convirtió el invierno de Nueva York en una postal de Los Ángeles.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/6ra4GIOgCZQZMOaUECftGN" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El disidente</div>
+          <div class="ac-name">Frank Zappa</div>
+          <div class="ac-note">Desde Laurel Canyon se burló de la contracultura mientras la definía.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">La cronista</div>
+          <div class="ac-name">Joni Mitchell</div>
+          <div class="ac-note">Su casa en Lookout Mountain fue el centro de gravedad de todo el cañón.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Antes de todo</div>
+          <div class="ac-name">The Beach Boys</div>
+          <div class="ac-note">'Pet Sounds' se grabó aquí y le cambió las reglas del juego a los Beatles.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/3cdvlbCYf4WoBdy89RWkNS" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El riff de diecisiete minutos</div>
+          <div class="ac-name">Iron Butterfly</div>
+          <div class="ac-note">'In-A-Gadda-Da-Vida' ocupó una cara entera y vendió cuatro millones de copias.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/5q9nLsvWwbSUW1kRyhZLAx" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Jazz psicodélico</div>
+          <div class="ac-name">Spirit</div>
+          <div class="ac-note">El eslabón perdido entre el jazz de la costa oeste y el rock progresivo.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/2VIoWte1HPDbZ2WqHd2La7" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">Pop de Sunset</div>
+          <div class="ac-name">The Turtles</div>
+          <div class="ac-note">'Happy Together' es la cara luminosa de la misma escena que parió a The Doors.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+        <a href="https://open.spotify.com/artist/2ebK4ueGwhVaXUm060m1BS" target="_blank" rel="noopener" class="artist-card fade-up">
+          <div class="ac-role">El extremo</div>
+          <div class="ac-name">Captain Beefheart</div>
+          <div class="ac-note">Desde el desierto de Mojave llevó el blues a un territorio que nadie ha vuelto a pisar.</div>
+          <span class="ac-go">Abrir en Spotify ↗</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+
 <!-- FOOTER -->
 <footer class="footer">
   <span class="brand-seal seal-footer"></span>
   <div class="footer-brand">El Pasaporte Sinfónico</div>
   <div class="footer-tag">El podcast donde la música viaja</div>
   <div class="footer-links">
-    <a href="https://pasaporte-sinfonico.netlify.app">Inicio</a>
+    <a href="https://elpasaportesinfonico-web.github.io/pasaporte-sinfonico/">Inicio</a>
     <a href="https://open.spotify.com/show/0gYgTB6oyizyaaaHxhQORe" target="_blank">Spotify</a>
     <a href="https://www.instagram.com/elpasaportesinfonico" target="_blank">Instagram</a>
     <a href="https://www.facebook.com/ELPasaporteSinfonico" target="_blank">Facebook</a>
-    <a href="https://www.youtube.com/@ElPasaporteSinfonico" target="_blank">YouTube</a>
+    <a href="https://www.youtube.com/@elpasaportesinfonico4071" target="_blank">YouTube</a>
   </div>
   <p class="footer-disc">
     Esta guía es de carácter orientativo. Verifica horarios, precios y disponibilidad antes de visitar. Los enlaces de afiliados nos ayudan a mantener el proyecto sin costo para ti. © 2026 El Pasaporte Sinfónico.
