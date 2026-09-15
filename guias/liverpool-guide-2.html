@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Liverpool · The Beatles — El Pasaporte Sinfónico</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cinzel:wght@700;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cinzel:wght@700;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@300;400;600;700&family=Rubik+Bubbles&display=swap" rel="stylesheet">
 
 <style>
 /* ═══ COLOR TOKENS — ELECTRIC ROCK · "Liverpool/Beatles" variant ═══
@@ -31,7 +31,7 @@
 
   --rule:    #2a2835;
 
-  --f-display: 'Cinzel', serif;
+  --f-display: 'Rubik Bubbles', 'Cinzel', serif;   /* lettering psicodélico estilo Yellow Submarine */
   --f-head:    'Playfair Display', serif;
   --f-body:    'Libre Baskerville', serif;
   --f-label:   'Oswald', sans-serif;
@@ -845,6 +845,15 @@ footer {
   .cards-grid { grid-template-columns: 1fr; }
   .transport-grid { grid-template-columns: 1fr; }
 }
+
+/* ═══ Lettering estilo Yellow Submarine ═══
+   Rubik Bubbles es redonda y voluminosa: necesita menos interletraje
+   que Cinzel para que las letras se toquen como en el rótulo de 1968. */
+.hero-title, .section-title { letter-spacing: 0.005em; }
+.tribute-box h2 { letter-spacing: 0.02em; }
+.band-name { letter-spacing: 0.01em; }
+.nav-logo, .footer-logo { letter-spacing: 0.04em; }
+.stat-cell .num { letter-spacing: 0; }
 </style>
 </head>
 
