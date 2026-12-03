@@ -1,0 +1,89 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   Elementos comunes de la portada y las guías de El Pasaporte Sinfónico.
+   Clases con prefijo eps- y colores propios, para verse igual en todas las
+   guías aunque cada una tenga su paleta.
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  --eps-fondo: #0c0b10;
+  --eps-fondo-2: #15131b;
+  --eps-dorado: #d4a93a;
+  --eps-hueso: #efe7da;
+  --eps-humo: #a39c90;
+  --eps-borde: rgba(212, 169, 58, 0.28);
+  --eps-rotulo: 'Oswald', 'Arial Narrow', system-ui, sans-serif;
+  --eps-titular: 'Playfair Display', Georgia, serif;
+}
+
+/* ── Botón fijo de vuelta a la portada ── */
+.eps-volver {
+  position: fixed; left: 16px; bottom: 16px; z-index: 900;
+  display: inline-flex; align-items: center; gap: 0.4em;
+  padding: 0.55em 1em;
+  font: 600 0.72rem/1 var(--eps-rotulo); letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--eps-hueso); text-decoration: none;
+  background: rgba(12, 11, 16, 0.88); backdrop-filter: blur(8px);
+  border: 1px solid var(--eps-borde); border-radius: 999px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  transition: border-color .2s, color .2s;
+}
+.eps-volver:hover, .eps-volver:focus-visible { color: var(--eps-dorado); border-color: var(--eps-dorado); }
+@media print { .eps-volver { display: none; } }
+
+/* ── Franja común antes del pie de cada guía ── */
+.eps-franja {
+  background: var(--eps-fondo-2);
+  border-top: 1px solid var(--eps-borde);
+  padding: 3.5rem 1.5rem 2.5rem;
+  color: var(--eps-hueso);
+}
+.eps-franja__inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.eps-franja__tag {
+  margin: 0 0 0.6rem;
+  font: 600 0.7rem/1.2 var(--eps-rotulo); letter-spacing: 0.26em; text-transform: uppercase;
+  color: var(--eps-dorado);
+}
+.eps-franja__titulo {
+  margin: 0 0 0.9rem;
+  font: 700 1.25rem/1.3 var(--eps-titular);
+  color: var(--eps-hueso);
+}
+.eps-franja__links { margin: 0; font: 400 0.95rem/1.9 Georgia, serif; color: var(--eps-humo); }
+.eps-franja__links a { color: var(--eps-hueso); text-decoration: underline; text-decoration-color: var(--eps-borde); text-underline-offset: 3px; }
+.eps-franja__links a:hover { color: var(--eps-dorado); }
+.eps-franja__legal {
+  max-width: 1100px; margin: 2.5rem auto 0;
+  font: 400 0.72rem/1 var(--eps-rotulo); letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--eps-humo);
+}
+.eps-franja__legal a { color: var(--eps-humo); text-decoration: none; }
+.eps-franja__legal a:hover { color: var(--eps-dorado); }
+.eps-franja [hidden] { display: none !important; }
+
+/* Espacio para que el botón fijo no tape el final del pie */
+.eps-franja ~ footer { padding-bottom: 4.5rem; }
+
+/* ── Aviso de cookies ── */
+.eps-cookies {
+  position: fixed; z-index: 1100;
+  left: 16px; right: 16px; bottom: 16px;
+  max-width: 560px; margin: 0 auto;
+  padding: 1.1rem 1.2rem;
+  background: var(--eps-fondo); color: var(--eps-hueso);
+  border: 1px solid var(--eps-borde); border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  font: 400 0.92rem/1.6 Georgia, serif;
+}
+.eps-cookies p { margin: 0 0 0.9rem; }
+.eps-cookies a { color: var(--eps-dorado); }
+.eps-cookies__botones { display: flex; gap: 0.6rem; justify-content: flex-end; flex-wrap: wrap; }
+.eps-cookies button {
+  min-height: 44px; padding: 0 1.2rem; cursor: pointer;
+  font: 600 0.74rem/1 var(--eps-rotulo); letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--eps-hueso); background: transparent;
+  border: 1px solid var(--eps-borde); border-radius: 6px;
+}
+.eps-cookies button.eps-cookies__aceptar { background: var(--eps-dorado); color: #14110a; border-color: var(--eps-dorado); }

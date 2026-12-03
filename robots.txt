@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /constructor/
+Disallow: /estudio/
+Disallow: /api/
+
+Sitemap: https://www.elpasaportesinfonico.com/sitemap.xml
