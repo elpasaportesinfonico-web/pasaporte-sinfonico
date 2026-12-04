@@ -19,9 +19,9 @@ Object.assign(window.EPS, {
 
   // Formulario de contacto. Con '/api/contacto.php' el mensaje se envía desde
   // el servidor; vacío = se abre el correo del visitante (mailto), como antes.
-  // Activarlo cuando exista el buzón hola@ con SPF y DKIM (Bloque A).
-  contactoEndpoint: '',
+  // Activado el 4-dic-2026: buzón hola@ creado y SPF, DKIM y DMARC en PASS.
+  contactoEndpoint: '/api/contacto.php',
 
   // Dirección que se muestra en la web como respaldo del formulario.
-  correoContacto: 'elpasaportesinfonico@gmail.com'
+  correoContacto: 'hola@elpasaportesinfonico.com'
 });
