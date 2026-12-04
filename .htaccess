@@ -1,0 +1,6 @@
+# El Pasaporte Sinfónico: el despliegue desde GitHub copia el repositorio entero.
+# Estas reglas ocultan al público lo que es solo de trabajo (código fuente,
+# herramientas y notas). La web pública no las necesita.
+RedirectMatch 404 ^/(src|herramientas|node_modules|\.git)(/.*)?$
+RedirectMatch 404 ^/(package\.json|package-lock\.json|\.gitignore|\.nojekyll|\.htaccess)$
+RedirectMatch 404 ^/[^/]+\.md$
