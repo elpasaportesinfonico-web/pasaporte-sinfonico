@@ -34,7 +34,7 @@ sitio de vista previa y, si está bien, se fusiona a `main`, que lo publica.
 
 ## Después de fusionar
 
-- [ ] En el Administrador de archivos de hPanel, comprobar si siguen en `public_html` los 11 archivos borrados de la raíz (`_ds_bundle.js`, `base.css`, `colors.css`, `effects.css`, `fonts.css`, `spacing.css`, `styles.css`, `typography.css`, `logo-full.png`, `logo-ink.png`, `logo-white.png`). Si el despliegue no los borró, eliminarlos a mano.
+- [x] ~~Borrar a mano los 11 archivos viejos de la raíz~~: no hace falta. Probado el 4-dic en la vista previa: cada despliegue deja `public_html` igual que el repositorio y borra lo que sobra. Por eso mismo, **no subir nunca archivos a mano al sitio en vivo**: el siguiente despliegue los borraría.
 - [ ] Enviar `sitemap.xml` en Google Search Console.
 
 ## Activar después, sin tocar código: `assets/eps-config.js`
