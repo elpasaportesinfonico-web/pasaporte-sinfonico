@@ -198,7 +198,7 @@
 
     const SOCIALS = [
       { label: 'Instagram', href: 'https://www.instagram.com/elpasaportesinfonico?igsh=MXQ3MXh6OTNweHQ5bw==' },
-      { label: 'YouTube',   href: 'https://www.youtube.com/@elpasaportesinfonico4071' },
+      { label: 'YouTube',   href: 'https://www.youtube.com/@elpasaportesinfonico' },
       { label: 'Facebook',  href: 'https://www.facebook.com/profile.php?id=100079151904836&locale=es_LA' },
       { label: 'TikTok',    href: 'https://www.tiktok.com/@elpasaportesinfonico' },
       { label: 'X',         href: 'https://x.com/elpassinfonico' },

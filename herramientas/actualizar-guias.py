@@ -43,7 +43,7 @@ PODCAST = [
     ("Spotify", "https://open.spotify.com/show/0gYgTB6oyizyaaaHxhQORe"),
     ("iVoox", "https://www.ivoox.com/en/podcast-pasaporte-sinfonico_sq_f11594315_1.html"),
     ("Fountain.fm", "https://fountain.fm/show/rX9KQeKnKpXycUfotd0e"),
-    ("YouTube", "https://www.youtube.com/@elpasaportesinfonico4071"),
+    ("YouTube", "https://www.youtube.com/@elpasaportesinfonico"),
 ]
 
 

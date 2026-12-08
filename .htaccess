@@ -4,3 +4,9 @@
 RedirectMatch 404 ^/(src|herramientas|node_modules|\.git)(/.*)?$
 RedirectMatch 404 ^/(package\.json|package-lock\.json|\.gitignore|\.nojekyll|\.htaccess)$
 RedirectMatch 404 ^/[^/]+\.md$
+
+# Una sola dirección para la web: sin www → con www (lo que dicen las URL canónicas).
+# Solo afecta al dominio propio; la vista previa en hostingersite.com no cambia.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^elpasaportesinfonico\.com$ [NC]
+RewriteRule ^(.*)$ https://www.elpasaportesinfonico.com/$1 [R=301,L]
