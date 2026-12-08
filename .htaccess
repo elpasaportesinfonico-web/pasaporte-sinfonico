@@ -10,3 +10,12 @@ RedirectMatch 404 ^/[^/]+\.md$
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^elpasaportesinfonico\.com$ [NC]
 RewriteRule ^(.*)$ https://www.elpasaportesinfonico.com/$1 [R=301,L]
+
+# Las páginas se revisan en cada visita, para que un cambio publicado se vea al
+# momento. Los .js y .css llevan ?v=<huella> (herramientas/versionar.py), así
+# que pueden quedarse 7 días en la caché del navegador sin quedar viejos.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

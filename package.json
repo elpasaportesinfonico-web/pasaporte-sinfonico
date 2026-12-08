@@ -3,7 +3,7 @@
   "private": true,
   "description": "Web de El Pasaporte Sinfónico. Hostinger publica los archivos del repositorio tal cual: después de editar src/portada.jsx hay que ejecutar npm run build y subir el resultado.",
   "scripts": {
-    "build": "esbuild src/portada.jsx --outfile=assets/js/portada.js --loader:.jsx=jsx --jsx=transform --target=es2018 --minify --legal-comments=none"
+    "build": "esbuild src/portada.jsx --outfile=assets/js/portada.js --loader:.jsx=jsx --jsx=transform --target=es2018 --minify --legal-comments=none && python3 herramientas/versionar.py"
   },
   "devDependencies": {
     "esbuild": "^0.25.0",
