@@ -11,7 +11,7 @@ Object.assign(window.EPS, {
   // Copiar solo el ID que aparece en data-reach-form="…".
   // Vacío = la newsletter no se muestra (ni en la portada ni en las guías).
   reachFormPortada: '50f54c19-73a1-4ca7-bdb7-0a5f68f8e5db',
-  reachFormGuias: '',
+  reachFormGuias: '01209dc1-dacd-4db0-952f-e8dda813cd0a',
 
   // Google Analytics 4: ID de medición con forma G-XXXXXXXXXX.
   // Vacío = sin analítica y sin aviso de cookies.
