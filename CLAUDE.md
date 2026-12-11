@@ -63,11 +63,13 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 
 ## Próximos pasos (actualizado 11-dic-2026)
 
-1. ~~**Formulario "Newsletter – Guías"**~~ en vivo desde el 11-dic-2026 (ID en `reachFormGuias`). Pendiente: Reach no dejó quitarle la etiqueta `form:Newsletter - Portada` heredada de la copia; quitarla a mano en Reach → Forms.
+1. ~~**Formulario "Newsletter – Guías"**~~ en vivo desde el 11-dic-2026 (ID en `reachFormGuias`). Lleva también la etiqueta `form:Newsletter - Portada` heredada de la copia: Reach no deja quitarla (su servidor responde 409). Para saber quién vino de las guías, filtrar por `form:Newsletter - Guías`, que solo tienen ellos.
 2. ~~**Cookies de Reach**~~ hecho el 11-dic-2026: Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
-3. **Correo de bienvenida:** plantilla en español con la línea de contacto `hola@`, y una automatización que la envíe al confirmar la suscripción.
+3. **Correo de bienvenida:** el plan actual, Reach 100 (gratis hasta el 11-dic-2027; luego USD 17,88 al año), **no permite activar automatizaciones**. Hace falta subir a Reach 500.
+   - Ya existe en Reach la automatización "Single welcome email" (suscripción → correo), en borrador y sin plantilla.
+   - En Reach las plantillas solo se crean con su IA (gasta créditos). El texto en español está redactado; falta decidir cómo cargarlo.
 4. **Google Analytics (GA4):** crear la propiedad y poner el ID en `gaId`. La analítica solo se carga si el visitante acepta las cookies.
-5. **Contacto de prueba:** borrarlo de Reach (Audience → Contacts) antes de la primera newsletter.
+5. **Contactos de prueba:** en Reach hay 2 (`elpasaportesinfonico@gmail.com` y uno personal llamado "Prueba"). Confirmar con el equipo cuál borrar antes de la primera newsletter.
 6. **Después:** nuevas guías (Puerto Rico), mejoras de diseño y prototipo en AI Builder.
 
 ## Reglas
