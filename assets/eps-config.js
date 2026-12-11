@@ -10,7 +10,7 @@ Object.assign(window.EPS, {
   // Formularios de Hostinger Reach: Reach → Forms → (formulario) → Embed.
   // Copiar solo el ID que aparece en data-reach-form="…".
   // Vacío = la newsletter no se muestra (ni en la portada ni en las guías).
-  reachFormPortada: '',
+  reachFormPortada: '50f54c19-73a1-4ca7-bdb7-0a5f68f8e5db',
   reachFormGuias: '',
 
   // Google Analytics 4: ID de medición con forma G-XXXXXXXXXX.

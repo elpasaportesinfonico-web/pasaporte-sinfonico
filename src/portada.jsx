@@ -408,6 +408,10 @@
               lead="Una vez al mes y con cada episodio nuevo: la guía del mes, los festivales que vienen y una canción para el camino."
             />
             <div className="newsletter__form" ref={caja} />
+            <p className="form__note newsletter__nota">
+              Te llegará un correo para confirmar la suscripción. Sin spam: puedes darte de baja cuando quieras.
+              {' '}Más detalles en nuestra <a href="./legal/privacidad.html">política de privacidad</a>.
+            </p>
           </div>
         </section>
       );
