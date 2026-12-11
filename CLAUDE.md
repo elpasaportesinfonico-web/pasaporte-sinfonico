@@ -63,7 +63,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 
 ## Próximos pasos (actualizado 11-dic-2026)
 
-1. **Formulario "Newsletter – Guías":** mismos ajustes que el de la portada. Su ID va en `reachFormGuias`, primero en la vista previa.
+1. ~~**Formulario "Newsletter – Guías"**~~ en vivo desde el 11-dic-2026 (ID en `reachFormGuias`). Pendiente: Reach no dejó quitarle la etiqueta `form:Newsletter - Portada` heredada de la copia; quitarla a mano en Reach → Forms.
 2. **Cookies de Reach** en `legal/cookies.html`, donde está el comentario "Sesión 2".
 3. **Correo de bienvenida:** plantilla en español con la línea de contacto `hola@`, y una automatización que la envíe al confirmar la suscripción.
 4. **Google Analytics (GA4):** crear la propiedad y poner el ID en `gaId`. La analítica solo se carga si el visitante acepta las cookies.
