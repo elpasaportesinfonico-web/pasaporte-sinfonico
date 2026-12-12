@@ -15,7 +15,7 @@ Object.assign(window.EPS, {
 
   // Google Analytics 4: ID de medición con forma G-XXXXXXXXXX.
   // Vacío = sin analítica y sin aviso de cookies.
-  gaId: '',
+  gaId: 'G-PG6E8Y6DKR',
 
   // Formulario de contacto. Con '/api/contacto.php' el mensaje se envía desde
   // el servidor; vacío = se abre el correo del visitante (mailto), como antes.
