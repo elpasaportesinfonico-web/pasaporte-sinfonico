@@ -61,15 +61,13 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 - **Cómo se monta:** si en `eps-config.js` hay un ID, la portada (y las guías, con `reachFormGuias`) muestran la sección y cargan `https://cdn-reach.hostinger.com/js/embed.js`. Sin ID, la sección queda oculta.
 - **No uses "Build with AI" ni "Rewrite" en Reach:** gastan créditos de IA de Hostinger, que son compartidos y limitados. La recarga automática de créditos debe seguir apagada.
 
-## Próximos pasos (actualizado 11-dic-2026)
+## Próximos pasos (actualizado 12-dic-2026)
 
 1. ~~**Formulario "Newsletter – Guías"**~~ en vivo desde el 11-dic-2026 (ID en `reachFormGuias`). Lleva también la etiqueta `form:Newsletter - Portada` heredada de la copia: Reach no deja quitarla (su servidor responde 409). Para saber quién vino de las guías, filtrar por `form:Newsletter - Guías`, que solo tienen ellos.
 2. ~~**Cookies de Reach**~~ hecho el 11-dic-2026: Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
-3. **Correo de bienvenida:** el plan actual, Reach 100 (gratis hasta el 11-dic-2027; luego USD 17,88 al año), **no permite activar automatizaciones**. Hace falta subir a Reach 500.
-   - Ya existe en Reach la automatización "Single welcome email" (suscripción → correo), en borrador y sin plantilla.
-   - En Reach las plantillas solo se crean con su IA (gasta créditos). El texto en español está redactado; falta decidir cómo cargarlo.
-4. **Google Analytics (GA4):** crear la propiedad y poner el ID en `gaId`. La analítica solo se carga si el visitante acepta las cookies.
-5. **Contactos de prueba:** en Reach hay 2 (`elpasaportesinfonico@gmail.com` y uno personal llamado "Prueba"). Confirmar con el equipo cuál borrar antes de la primera newsletter.
+3. **Correo de bienvenida:** decisión del 12-dic-2026: **se mantiene Reach 100** (gratis hasta el 11-dic-2027; luego USD 17,88 al año), que no permite automatizaciones. No hay correo automático: el texto en español ya está redactado y se envía a mano cuando el equipo lo decida. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
+4. **Google Analytics (GA4):** propiedad creada el 12-dic-2026 y vinculada con Search Console. Falta poner el ID (`G-…`) en `gaId`. El aviso de cookies y la carga condicionada ya están programados en `eps-comun.js`, y `_ga` ya figura en `legal/cookies.html`.
+5. ~~**Contactos de prueba**~~ decisión del 12-dic-2026: **se quedan los dos** (`elpasaportesinfonico@gmail.com` y "Prueba") para recibir copias de control de cada newsletter.
 6. **Después:** nuevas guías (Puerto Rico), mejoras de diseño y prototipo en AI Builder.
 
 ## Reglas
