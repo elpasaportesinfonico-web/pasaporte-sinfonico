@@ -67,7 +67,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 2. ~~**Cookies de Reach**~~ hecho el 11-dic-2026: Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
 3. **Correo de bienvenida:** decisión del 12-dic-2026: **se mantiene Reach 100** (gratis hasta el 11-dic-2027; luego USD 17,88 al año), que no permite automatizaciones. No hay correo automático: el texto en español ya está redactado y se envía a mano cuando el equipo lo decida. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
 4. **Google Analytics (GA4):** propiedad creada el 12-dic-2026 y vinculada con Search Console. ID `G-PG6E8Y6DKR` puesto en `gaId` el 12-dic-2026; en vivo el 12-dic-2026. El aviso de cookies y la carga condicionada ya están programados en `eps-comun.js`, y `_ga` ya figura en `legal/cookies.html`.
-5. ~~**Contactos de prueba**~~ decisión del 12-dic-2026: **se quedan los dos** (`elpasaportesinfonico@gmail.com` y "Prueba") para recibir copias de control de cada newsletter.
+5. ~~**Contactos de prueba**~~ decisión del 12-dic-2026: **se quedan los dos** (el del proyecto y "Prueba") para recibir copias de control de cada newsletter.
 6. **Después:** nuevas guías (Puerto Rico), mejoras de diseño y prototipo en AI Builder.
 
 ## Reglas
