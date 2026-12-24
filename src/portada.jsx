@@ -405,7 +405,7 @@
               align="center"
               tag="Newsletter"
               title="El viaje sigue<br><em>en tu correo</em>"
-              lead="Una vez al mes y con cada episodio nuevo: la guía del mes, los festivales que vienen y una canción para el camino."
+              lead="Una vez al mes: la guía del mes, los festivales que vienen y una canción para el camino."
             />
             <div className="newsletter__form" ref={caja} />
             <p className="form__note newsletter__nota">
