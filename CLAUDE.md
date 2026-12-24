@@ -61,14 +61,22 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 - **Cómo se monta:** si en `eps-config.js` hay un ID, la portada (y las guías, con `reachFormGuias`) muestran la sección y cargan `https://cdn-reach.hostinger.com/js/embed.js`. Sin ID, la sección queda oculta.
 - **No uses "Build with AI" ni "Rewrite" en Reach:** gastan créditos de IA de Hostinger, que son compartidos y limitados. La recarga automática de créditos debe seguir apagada.
 
-## Próximos pasos (actualizado 12-dic-2026)
+## Próximos pasos (actualizado 24-dic-2026)
 
-1. ~~**Formulario "Newsletter – Guías"**~~ en vivo desde el 11-dic-2026 (ID en `reachFormGuias`). Lleva también la etiqueta `form:Newsletter - Portada` heredada de la copia: Reach no deja quitarla (su servidor responde 409). Para saber quién vino de las guías, filtrar por `form:Newsletter - Guías`, que solo tienen ellos.
-2. ~~**Cookies de Reach**~~ hecho el 11-dic-2026: Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
-3. **Correo de bienvenida:** decisión del 12-dic-2026: **se mantiene Reach 100** (gratis hasta el 11-dic-2027; luego USD 17,88 al año), que no permite automatizaciones. No hay correo automático: el texto en español ya está redactado y se envía a mano cuando el equipo lo decida. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
-4. **Google Analytics (GA4):** propiedad creada el 12-dic-2026 y vinculada con Search Console. ID `G-PG6E8Y6DKR` puesto en `gaId` el 12-dic-2026; en vivo el 12-dic-2026. El aviso de cookies y la carga condicionada ya están programados en `eps-comun.js`, y `_ga` ya figura en `legal/cookies.html`.
-5. ~~**Contactos de prueba**~~ decisión del 12-dic-2026: **se quedan los dos** (el del proyecto y "Prueba") para recibir copias de control de cada newsletter.
-6. **Después:** nuevas guías (Puerto Rico), mejoras de diseño y prototipo en AI Builder.
+1. **Primera newsletter "Boarding Pass": viernes 15-ene-2027.** Decidido el 24-dic: sale una al mes, y Juan Ignacio la aprueba y la envía. **Bloqueada** hasta tener la dirección postal del pie, que exige la ley canadiense antispam; Juan Ignacio la está averiguando.
+2. **Ajustar la frecuencia:** la portada promete "Una vez al mes y con cada episodio nuevo" (`src/portada.jsx`) y el agente prepara dos borradores por semana. Ninguno cuadra con una al mes.
+3. **Correo de bienvenida:** Juan Ignacio lo envía a mano y revisa los suscriptores nuevos cada lunes. El texto en español ya está redactado. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
+4. **Search Console:** comprobar que el sitemap aparece como "Correcto".
+5. **Travelpayouts:** revisar en qué estado está la cuenta. La web no tiene enlaces de afiliado todavía; 6 guías suman 23 enlaces a Booking, Viator y GetYourGuide.
+6. **Después, orden por elegir:** publicar la guía de Puerto Rico (terminada, fuera de este repositorio), mejoras de diseño y prototipo en AI Builder.
+
+### Hecho y decidido
+
+- **Formularios de newsletter:** en vivo en la portada y en las guías desde el 11-dic-2026. El de las guías lleva también la etiqueta `form:Newsletter - Portada`, heredada de la copia: Reach no deja quitarla (su servidor responde 409). Para saber quién vino de las guías, filtrar por `form:Newsletter - Guías`.
+- **Cookies de Reach (11-dic-2026):** Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
+- **Plan Reach 100 (12-dic-2026):** 100 contactos y 200 correos al mes, sin automatizaciones. Gratis hasta el 11-dic-2027; luego USD 17,88 al año más impuestos.
+- **Contactos de prueba (12-dic-2026):** se quedan los dos (el del proyecto y "Prueba") para recibir copias de control de cada newsletter.
+- **Google Analytics (12-dic-2026):** GA4 en vivo con el ID `G-PG6E8Y6DKR` en `gaId`, vinculado con Search Console. Solo se carga si el visitante acepta las cookies (`eps-comun.js`).
 
 ## Reglas
 

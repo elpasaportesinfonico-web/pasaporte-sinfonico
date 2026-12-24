@@ -1,8 +1,7 @@
 # Rama `preparacion-viernes`: qué revisar antes de fusionar
 
-Esta rama prepara el trabajo técnico de la Sesión 1 (viernes 4 de diciembre de 2026).
-**Nada de esto está en vivo**: Hostinger publica solo la rama `main`. Se revisa en el
-sitio de vista previa y, si está bien, se fusiona a `main`, que lo publica.
+**Revisión cerrada:** el equipo la aprobó y se publicó en `main` el 8 de diciembre de 2026.
+Este archivo queda como registro. Lo pendiente está en "Próximos pasos" de `CLAUDE.md`.
 
 ## Qué cambia
 
