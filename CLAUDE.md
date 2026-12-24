@@ -67,7 +67,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 2. **Ajustar el agente de la newsletter:** prepara dos borradores por semana y hay que pasarlo a uno al mes. La portada ya dice "Una vez al mes" desde el 24-dic-2026.
 3. **Correo de bienvenida:** Juan Ignacio lo envía a mano y revisa los suscriptores nuevos cada lunes. El texto en español ya está redactado. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
 4. **Search Console:** revisar hacia el 7-ene-2027, en Indexación → Páginas, si Google ya muestra `guias/nueva-york-salsa-guide.html`, la única guía que falta. La indexación se solicitó el 24-dic-2026; no hace falta repetirla.
-5. **Travelpayouts:** revisar en qué estado está la cuenta. La web no tiene enlaces de afiliado todavía; 6 guías suman 23 enlaces a Booking, Viator y GetYourGuide.
+5. **Travelpayouts (en pausa):** la cuenta está activa, pero el 24-dic-2026 rechazó Booking, Viator y GetYourGuide por falta de visitas: piden 1.000 visitantes únicos al mes durante tres meses seguidos. No volver a enviar el proyecto a revisión antes de cumplirlo. Mientras tanto, valorar la inscripción directa en Viator. No conectar "Drive" (script que cambia los enlaces de la web). Hay 24 enlaces normales a esas marcas en 6 guías.
 6. **Después, orden por elegir:** publicar la guía de Puerto Rico (terminada, fuera de este repositorio), mejoras de diseño y prototipo en AI Builder.
 
 ### Hecho y decidido
