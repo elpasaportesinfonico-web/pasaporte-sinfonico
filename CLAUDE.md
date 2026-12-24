@@ -64,7 +64,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 ## Próximos pasos (actualizado 24-dic-2026)
 
 1. **Primera newsletter "Boarding Pass": viernes 15-ene-2027.** Decidido el 24-dic: sale una al mes, y Juan Ignacio la aprueba y la envía. **Bloqueada** hasta tener la dirección postal del pie, que exige la ley canadiense antispam; Juan Ignacio la está averiguando.
-2. **Ajustar la frecuencia:** la portada ya dice "Una vez al mes" en la vista previa; falta el visto bueno para pasarlo a `main`. El agente sigue preparando dos borradores por semana: hay que pasarlo a uno al mes.
+2. **Ajustar el agente de la newsletter:** prepara dos borradores por semana y hay que pasarlo a uno al mes. La portada ya dice "Una vez al mes" desde el 24-dic-2026.
 3. **Correo de bienvenida:** Juan Ignacio lo envía a mano y revisa los suscriptores nuevos cada lunes. El texto en español ya está redactado. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
 4. **Search Console:** comprobar que el sitemap aparece como "Correcto".
 5. **Travelpayouts:** revisar en qué estado está la cuenta. La web no tiene enlaces de afiliado todavía; 6 guías suman 23 enlaces a Booking, Viator y GetYourGuide.
