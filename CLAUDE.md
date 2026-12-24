@@ -66,7 +66,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 1. **Primera newsletter "Boarding Pass": viernes 15-ene-2027.** Decidido el 24-dic: sale una al mes, y Juan Ignacio la aprueba y la envía. **Bloqueada** hasta tener la dirección postal del pie, que exige la ley canadiense antispam; Juan Ignacio la está averiguando.
 2. **Ajustar el agente de la newsletter:** prepara dos borradores por semana y hay que pasarlo a uno al mes. La portada ya dice "Una vez al mes" desde el 24-dic-2026.
 3. **Correo de bienvenida:** Juan Ignacio lo envía a mano y revisa los suscriptores nuevos cada lunes. El texto en español ya está redactado. La automatización "Single welcome email" queda en borrador por si algún día se sube a Reach 500.
-4. **Search Console:** comprobar que el sitemap aparece como "Correcto".
+4. **Search Console:** solicitar la indexación de `guias/nueva-york-salsa-guide.html`, la única guía que Google todavía no muestra (24-dic-2026).
 5. **Travelpayouts:** revisar en qué estado está la cuenta. La web no tiene enlaces de afiliado todavía; 6 guías suman 23 enlaces a Booking, Viator y GetYourGuide.
 6. **Después, orden por elegir:** publicar la guía de Puerto Rico (terminada, fuera de este repositorio), mejoras de diseño y prototipo en AI Builder.
 
@@ -76,6 +76,7 @@ Responde siempre en **español**. El equipo no es técnico: explica paso a paso 
 - **Cookies de Reach (11-dic-2026):** Reach no crea cookies en el dominio; solo la clave `reach_imp_<ID>` en el almacenamiento local, ya listada en `legal/cookies.html`.
 - **Plan Reach 100 (12-dic-2026):** 100 contactos y 200 correos al mes, sin automatizaciones. Gratis hasta el 11-dic-2027; luego USD 17,88 al año más impuestos.
 - **Contactos de prueba (12-dic-2026):** se quedan los dos (el del proyecto y "Prueba") para recibir copias de control de cada newsletter.
+- **Search Console (24-dic-2026):** sitemap "Correcto", con 11 páginas; 10 páginas indexadas y 2 sin indexar. Una es la dirección sin www, que ya redirige a www y no necesita nada; la otra, la guía de Nueva York.
 - **Google Analytics (12-dic-2026):** GA4 en vivo con el ID `G-PG6E8Y6DKR` en `gaId`, vinculado con Search Console. Solo se carga si el visitante acepta las cookies (`eps-comun.js`).
 
 ## Reglas
